@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="35"><title>CS 면접 질문</title><style>
-.fg{fill:#173863}.caption{fill:#485565}.arrow{stroke:#276ebe}.link{fill:#17253a}.muted{fill:#546680}.rule{stroke:#d0dae7}.bit{fill:#3286ec}
-@media(prefers-color-scheme:dark){.fg{fill:#4f7fbe}.caption{fill:#c0cbd8}.arrow{stroke:#8ec5ff}.link{fill:#f1f6fc}.muted{fill:#acbbcd}.rule{stroke:#2e3c4d}.bit{fill:#61acff}}
+.fg{fill:#1e61aa}.caption{fill:#485565}.arrow{stroke:#276ebe}.link{fill:#17253a}.muted{fill:#546680}.rule{stroke:#d0dae7}.bit{fill:#3286ec}
+@media(prefers-color-scheme:dark){.fg{fill:#99cdff}.caption{fill:#c0cbd8}.arrow{stroke:#8ec5ff}.link{fill:#f1f6fc}.muted{fill:#acbbcd}.rule{stroke:#2e3c4d}.bit{fill:#61acff}}
 </style><style>
 @keyframes pixelPulse{
   0%,30%,100%{filter:brightness(1) drop-shadow(0 0 0 transparent)}
