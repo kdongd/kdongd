@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="86"><title>OGV · 라운지바 웹사이트 자체 개발 및 운영</title><style>
-.fg{fill:#203e68}.caption{fill:#485565}.arrow{stroke:#276ebe}.link{fill:#17253a}.muted{fill:#546680}.rule{stroke:#d0dae7}.bit{fill:#3286ec}
-@media(prefers-color-scheme:dark){.fg{fill:#688cc1}.caption{fill:#c0cbd8}.arrow{stroke:#8ec5ff}.link{fill:#f1f6fc}.muted{fill:#acbbcd}.rule{stroke:#2e3c4d}.bit{fill:#61acff}}
+.fg{fill:#173863}.caption{fill:#485565}.arrow{stroke:#276ebe}.link{fill:#17253a}.muted{fill:#546680}.rule{stroke:#d0dae7}.bit{fill:#3286ec}
+@media(prefers-color-scheme:dark){.fg{fill:#4f7fbe}.caption{fill:#c0cbd8}.arrow{stroke:#8ec5ff}.link{fill:#f1f6fc}.muted{fill:#acbbcd}.rule{stroke:#2e3c4d}.bit{fill:#61acff}}
+</style><style>
+.arrow{--ink:#276ebe;--peak:#124e94;--glow:rgba(39,110,190,.46)}
+@media(prefers-color-scheme:dark){.arrow{--ink:#8ec5ff;--peak:#e1f4ff;--glow:rgba(94,183,255,.85)}}
+@keyframes linkGlow{
+  0%,28%,100%{stroke:var(--ink);opacity:.76;filter:drop-shadow(0 0 0 transparent)}
+  60%{stroke:var(--peak);opacity:1;filter:drop-shadow(0 0 2.6px var(--glow)) drop-shadow(0 0 1px var(--glow))}
+}
+@media(prefers-reduced-motion:no-preference){.arrow{animation:linkGlow 3.8s ease-in-out 0.00s infinite}}
 </style>
  <style>.pair{--gap:66px;transform:translateX(calc(100% - var(--gap)))}.mid,.small,.tiny{display:none}
  @media(max-width:138px){.pair{--gap:min(55px,49%)}.big{display:none}.mid{display:block}}
